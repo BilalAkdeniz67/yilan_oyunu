@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yılan Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>🐍 Yılan Oyunu</h1>
+            <div class="score-board">
+                <div class="score">Skor: <span id="score">0</span></div>
+                <div class="high-score">En Yüksek: <span id="highScore">0</span></div>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas"></canvas>
+            <div class="game-over" id="gameOver">
+                <h2>Oyun Bitti!</h2>
+                <p>Skorunuz: <span id="finalScore">0</span></p>
+                <button id="restartBtn">Tekrar Oyna</button>
+            </div>
+            <div class="start-message" id="startMessage">
+                <h3>Oyun Hazır!</h3>
+                <p>Bir yön tuşuna basın veya dokunun</p>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="desktop-controls">
+                <p>Klavye: ↑↓←→ veya WASD</p>
+            </div>
+            <div class="mobile-controls">
+                <div class="control-buttons">
+                    <button class="control-btn" id="upBtn">↑</button>
+                    <div class="middle-row">
+                        <button class="control-btn" id="leftBtn">←</button>
+                        <button class="control-btn" id="downBtn">↓</button>
+                        <button class="control-btn" id="rightBtn">→</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <p>Yılanı yönlendirin ve yemekleri toplayın!</p>
+            <p>Duvarlara veya kendinize çarpmayın!</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
